@@ -1,1 +1,1 @@
-Welcome to the alphaNLP wiki! This is the current plan ![Plan](https://imgur.com/5TmG6xQ):
+Welcome to the alphaNLP wiki! This is the current plan ![Plan](https://i.imgur.com/5TmG6xQ.jpg):
